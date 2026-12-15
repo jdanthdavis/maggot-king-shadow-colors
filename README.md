@@ -19,6 +19,12 @@ Recolors the drop shadows on the Maggot King's attacks for better accessibility.
 | --- | --- |
 | Shadow color | The color the shadows are recolored to. |
 
+## AI assistance
+
+This plugin was developed with the help of [Claude Code](https://claude.com/claude-code).
+
+Generated-by: Claude Code
+
 ## License
 
 BSD 2-Clause, like RuneLite.
