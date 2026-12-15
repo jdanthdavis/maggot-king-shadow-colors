@@ -3,11 +3,7 @@ plugins {
 }
 
 repositories {
-	mavenLocal {
-		content {
-			includeGroupByRegex("net\\.runelite.*")
-		}
-	}
+	mavenLocal()
 	maven {
 		url = 'https://repo.runelite.net'
 		content {
@@ -23,8 +19,8 @@ def pluginMainClass = 'com.maggotkingshadowcolors.MaggotKingShadowColorsPluginTe
 dependencies {
 	compileOnly group: 'net.runelite', name:'client', version: runeLiteVersion
 
-	compileOnly 'org.projectlombok:lombok:1.18.42'
-	annotationProcessor 'org.projectlombok:lombok:1.18.42'
+	compileOnly 'org.projectlombok:lombok:1.18.30'
+	annotationProcessor 'org.projectlombok:lombok:1.18.30'
 
 	testImplementation 'junit:junit:4.12'
 	testImplementation group: 'net.runelite', name:'client', version: runeLiteVersion
